@@ -3,10 +3,10 @@ package net.blay09.mods.craftingslots.client.screen;
 import net.blay09.mods.craftingslots.CraftingSlots;
 import net.blay09.mods.craftingslots.menu.InventoryCraftingMenu;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiPipeline;
 import net.minecraft.client.gui.navigation.ScreenPosition;
 import net.minecraft.client.gui.screens.inventory.AbstractRecipeBookScreen;
 import net.minecraft.client.gui.screens.recipebook.CraftingRecipeBookComponent;
-import net.minecraft.client.renderer.RenderPipelines;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.entity.player.Inventory;
@@ -28,19 +28,19 @@ public class InventoryCraftingScreen extends AbstractRecipeBookScreen<InventoryC
     }
 
     @Override
-    protected void extractLabels(GuiGraphicsExtractor guiGraphics, int i, int j) {
+    protected void extractLabels(GuiGraphicsExtractor guiGraphics) {
         guiGraphics.text(font, title, 8, imageHeight - 96 + 1, 0xFF404040, false);
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float a) {
-        super.extractBackground(graphics, mouseX, mouseY, a);
-        graphics.blit(RenderPipelines.GUI_TEXTURED, texture, leftPos, topPos, 0, 0, actualImageWidth, imageHeight, 256, 256);
+    public void extractBackground(GuiGraphicsExtractor graphics) {
+        super.extractBackground(graphics);
+        graphics.blit(GuiPipeline.TEXTURED, texture, leftPos, topPos, 0, 0, actualImageWidth, imageHeight, 256, 256);
     }
 
     @Override
-    protected boolean hasClickedOutside(double x, double y, int leftPos, int topPos) {
+    protected boolean hasClickedOutside(double x, double y) {
         final var isOutside = x < (double) leftPos || y < (double) topPos || x >= (double) (leftPos + actualImageWidth) || y >= (double) (topPos + this.imageHeight);
-        return isOutside && super.hasClickedOutside(x, y, leftPos, topPos);
+        return isOutside && super.hasClickedOutside(x, y);
     }
 }

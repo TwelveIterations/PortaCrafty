@@ -61,14 +61,14 @@ public class InventoryCraftingMenu extends CustomCraftingMenu {
         // Crafting Matrix
         for (int i = 0; i < 3; i++) {
             for (int j = 0; j < 3; j++) {
-                addSlot(new Slot(craftingContainer, j + i * 3, 119 + j * 18, 20 + i * 18));
+                addSlot(new Slot(craftingContainer, j + i * 3, 119 + j * 18, 20 + i * 18, Slot.Section.INPUT));
             }
         }
 
         // Inventory
         for (int i = 0; i < 3; i++) {
             for (int j = 0; j < 6; j++) {
-                addSlot(new Slot(playerInventory, j + i * 9 + 9, 8 + j * 18, 20 + i * 18));
+                addSlot(new Slot(playerInventory, j + i * 9 + 9, 8 + j * 18, 20 + i * 18, Slot.Section.INVENTORY));
             }
         }
 
@@ -78,7 +78,7 @@ public class InventoryCraftingMenu extends CustomCraftingMenu {
             if (i >= 6) {
                 x += 3;
             }
-            addSlot(new Slot(playerInventory, i, x, 78));
+            addSlot(new Slot(playerInventory, i, x, 78, Slot.Section.HOTBAR));
         }
 
         slotsChanged(craftingContainer);
