@@ -1,4 +1,4 @@
-# Crafting Slots
+# Porta Crafty
 
 Minecraft Mod. Adds an inventory crafting table and a normal portable one.
 

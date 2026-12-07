@@ -4,8 +4,8 @@
 
     "container.craftingslots.inventory_crafting": "背包合成",
 
-    "key.category.craftingslots.default": "Crafting Slots",
+    "key.category.craftingslots.default": "Porta Crafty",
     "key.craftingslots.portable_crafting": "打開便攜工作台",
 
-    "itemGroup.craftingslots.craftingslots": "Crafting Slots"
+    "itemGroup.craftingslots.craftingslots": "Porta Crafty"
 }

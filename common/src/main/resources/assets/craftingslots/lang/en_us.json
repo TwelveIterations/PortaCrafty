@@ -5,9 +5,9 @@
     "container.craftingslots.portable_crafting": "Portable Crafting",
     "container.craftingslots.inventory_crafting": "Inventory Crafting",
 
-    "key.category.craftingslots.default": "Crafting Slots",
+    "key.category.craftingslots.default": "Porta Crafty",
     "key.craftingslots.portable_crafting": "Open Portable Crafting",
     "key.craftingslots.back_to_inventory": "Back to Inventory",
 
-    "itemGroup.craftingslots.craftingslots": "Crafting Slots"
+    "itemGroup.craftingslots.craftingslots": "Porta Crafty"
 }
